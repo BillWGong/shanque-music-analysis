@@ -1,0 +1,52 @@
+{
+  "publication": {
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "width": 1920,
+    "height": 1080,
+    "nominal_fps": "60/1",
+    "frames": "11882",
+    "video_duration": "198.032875",
+    "audio_duration": "198.032875",
+    "format_duration": "198.032875",
+    "first_video_packet": [
+      0,
+      800,
+      "1/48000"
+    ],
+    "last_video_packet": [
+      9504800,
+      778,
+      "1/48000"
+    ]
+  },
+  "lossless_master": {
+    "video_codec": "h264",
+    "audio_codec": "alac",
+    "width": 1920,
+    "height": 1080,
+    "nominal_fps": "60/1",
+    "frames": "11882",
+    "video_duration": "198.032875",
+    "audio_duration": "198.032875",
+    "format_duration": "198.032875",
+    "first_video_packet": [
+      0,
+      800,
+      "1/48000"
+    ],
+    "last_video_packet": [
+      9504800,
+      778,
+      "1/48000"
+    ]
+  },
+  "lossless_pcm_match": true,
+  "original_decoded_pcm": {
+    "sha256": "6c32e1db86904879e915db2b1b2cfaba3fcf33bbfaf60a30d5e8affe5f9372e0",
+    "bytes": 38022312,
+    "stereo_samples": 9505578
+  },
+  "full_decode_without_errors": true,
+  "limitations": "AAC is lossy. ALAC PCM is sample-identical. Timebase checks do not certify musical interpretation or separation accuracy."
+}

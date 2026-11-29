@@ -1,0 +1,20 @@
+{
+  "scenes": [
+    {"id":"opening","start":0,"end":8.0,"kind":"opening","evidence":"用户提供封面与音频元数据","visual":"封面与大字歌名，随后退入纸色；全程不加额外声音"},
+    {"id":"breath","start":8.0,"end":19.15,"kind":"melody","caption":["拨弦的延音彼此重叠，构成和声。","歌声在它上方，走出另一条线。"],"caption_start":8.5,"caption_end":17.5,"evidence":"3.2–35.4 秒人声与 other 主导；可信人声音高与 other 起音；不推定具体和弦名","visual":"实际歌声音高的断续墨线，下面保留拨弦起音"},
+    {"id":"shortlong","start":19.15,"end":35.4,"kind":"rhythm","caption":["留意歌声停顿的地方。","拨弦仍把时间连接起来，空隙并不等于停止。"],"caption_start":20.4,"caption_end":29.4,"evidence":"人声短句之间的能量空隙；other 起音持续","visual":"歌声线与起音刻痕共用水平时间位置"},
+    {"id":"roots","start":35.4,"end":52.38,"kind":"roots","caption":["低音进入，声音有了更深的支撑。","上方的旋律可以延展，下方仍有方向。"],"caption_start":36.1,"caption_end":45.2,"evidence":"bass 分量 35.4 秒由底噪级跃升，原混音低频同时增加","visual":"低音轮廓从下方生长，承接上方延音与短起音"},
+    {"id":"return","start":52.38,"end":68.3,"kind":"compare","caption":["换了歌词，熟悉的句尾又回来了。","重复的旋律，让新增的低音更容易被听见。"],"caption_start":53.0,"caption_end":62.7,"evidence":"第一、第二段 E–A–G–E 附近的句尾轮廓相似；低音已持续进入","visual":"两次实际句尾音高并置，当前句逐步显现"},
+    {"id":"support","start":68.3,"end":84.3,"kind":"duet","caption":["低音不只是把声音变低。","它的移动，也在改变上方旋律的支点。"],"caption_start":70.0,"caption_end":79.4,"evidence":"bass 可信音高的移动与演唱同时存在；不推定和弦转位","visual":"歌声与低音分处上下，各自保留真实停顿"},
+    {"id":"space","start":84.3,"end":99.3,"kind":"space","caption":["歌声暂歇，器乐接过了位置。","持续的声音与短起音交错，空隙仍然清楚。"],"caption_start":85.2,"caption_end":94.7,"evidence":"84.3–115 秒 vocals 几乎消失，other 与 bass 持续","visual":"延音能量形成展开的印痕，真实起音嵌入其间；不是音符转写"},
+    {"id":"arrival","start":99.3,"end":115.05,"kind":"hits","caption":["鼓组的击打变得鲜明，重心向前移动。","声部的叠加，也能制造推进感。"],"caption_start":100.1,"caption_end":110.4,"evidence":"drums 能量于 99.3 秒显著抬升；频带击打事件来自分离音轨","visual":"高低击打分布于同一空间，音量决定墨痕面积"},
+    {"id":"register","start":115.05,"end":131.3,"kind":"register","caption":["句尾的旋律，抬高了一个八度。","音的关系相似，声音的位置更高。"],"caption_start":117.2,"caption_end":126.9,"evidence":"约 5.9–9.9 秒与 117.7–122.0 秒的 E/A/G/E 句尾，可信基频相差约 12 半音；只指句尾","visual":"两段实测句尾同尺度并置，不把缺失音高补成音符"},
+    {"id":"ensemble","start":131.3,"end":147.6,"kind":"ensemble","caption":["此时的厚度，来自同时进行的声部。","低音、击打和延音，各自占据不同的位置。"],"caption_start":132.3,"caption_end":142.3,"evidence":"各分离分量能量同时持续；只表声部作用，不把模型分量等同录音分轨","visual":"三条能量印痕与起音轨迹叠成地层，留出互不遮挡的空间"},
+    {"id":"sustain","start":147.6,"end":163.8,"kind":"sustain","caption":["持续的旋律，跨过一次次击打。","长线条与细节奏，同时向前。"],"caption_start":149.0,"caption_end":158.7,"evidence":"持续旋律分量与鼓组起音并存；旋律音源不确定，不写具体乐器","visual":"延音印痕横贯画面，击打以真实时间位置切入"},
+    {"id":"interlock","start":163.8,"end":178.45,"kind":"interlock","caption":["低处的重击，与高处的轻响。","它们的错开，把稳定的脉搏织得更细。"],"caption_start":164.8,"caption_end":174.5,"evidence":"分离鼓组 35–160 Hz 与 700–6500 Hz 起音时间；局部稳定脉搏拟合误差中位数 3.5 ms","visual":"高低击打在等时脉搏之间交错；不宣称小节首拍"},
+    {"id":"last","start":178.45,"end":194.7,"kind":"last","caption":["最后一次重唱，节奏没有停下。","句子走向终点，伴奏还保留着前行的惯性。"],"caption_start":179.4,"caption_end":189.6,"evidence":"用户 LRC 的末四句复现；鼓组、低音保持至演唱结束后","visual":"先前的印痕重新合拢，运动由全曲能量缓慢收束"},
+    {"id":"ending","start":194.7,"end":198.032875,"kind":"ending","evidence":"演唱能量退下，原混音和残余击打结束；不添加尾音","visual":"墨痕退为纸色，最后一帧与原音频结束对齐"}
+  ],
+  "publication_note":"本地制作不代表获得公开传播授权。原录音、词曲、封面授权需在公开发布前由发布者确认；本工程不自动上传。",
+  "rules":"屏幕只读取 caption；证据、id、时间码、技术说明不会进入视频。未使用歌词逐行字幕。"
+}
